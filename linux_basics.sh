@@ -32,13 +32,14 @@ echo "Searching for root:"
 grep "root" /etc/passwd
 
 # Task 8: Compress directory
+rm -f test_dir.zip
 zip -r test_dir.zip test_dir
 
 # Task 9: Extract ZIP file
 unzip -o test_dir.zip -d unzipped_dir
 
 # Task 10: Download sample file
-wget https://www.w3.org/TR/PNG/iso_8859-1.txt -O sample.txt
+wget -4 --timeout=20 --tries=2 https://raw.githubusercontent.com/git/git/master/README.md -O sample.txt
 
 # Task 11: Set read-only permissions
 if [ ! -f secure.txt ]; then

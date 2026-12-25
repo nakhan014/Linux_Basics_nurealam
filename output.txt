@@ -1,6 +1,5 @@
 total 0
--rw-rw-r-- 1 nure nure 0 Dec 25 14:25 renamed_eample.txt
--rw-rw-r-- 1 nure nure 0 Dec 25 14:56 renamed_example.txt
+-rw-rw-r-- 1 nure nure 0 Dec 25 19:01 renamed_example.txt
 Displaying /etc/passwd:
 root:x:0:0:root:/root:/bin/bash
 daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
@@ -66,19 +65,21 @@ mysql:x:112:115:MySQL Server:/nonexistent:/bin/false
 Searching for root:
 root:x:0:0:root:/root:/bin/bash
 nm-openvpn:x:984:984:NetworkManager OpenVPN:/var/lib/openvpn/chroot:/usr/sbin/nologin
-updating: test_dir/ (stored 0%)
-updating: test_dir/renamed_eample.txt (stored 0%)
-updating: test_dir/renamed_example.txt (stored 0%)
+  adding: test_dir/ (stored 0%)
+  adding: test_dir/renamed_example.txt (stored 0%)
 Archive:  test_dir.zip
- extracting: unzipped_dir/test_dir/renamed_eample.txt  
  extracting: unzipped_dir/test_dir/renamed_example.txt  
---2026-12-25 14:56:48--  https://www.w3.org/TR/PNG/iso_8859-1.txt
-Resolving www.w3.org (www.w3.org)... 104.18.23.19, 104.18.22.19, 2606:4700::6812:1713, ...
-Connecting to www.w3.org (www.w3.org)|104.18.23.19|:443... connected.
-HTTP request sent, awaiting response... 301 Moved Permanently
-Location: https://www.w3.org/TR/png/iso_8859-1.txt [following]
---2026-12-25 14:56:49--  https://www.w3.org/TR/png/iso_8859-1.txt
-Reusing existing connection to www.w3.org:443.
-HTTP request sent, awaiting response... 404 Not Found
-2026-12-25 14:56:49 ERROR 404: Not Found.
+--2026-12-25 19:01:39--  https://raw.githubusercontent.com/git/git/master/README.md
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.109.133, 185.199.108.133, 185.199.111.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.109.133|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 3808 (3.7K) [text/plain]
+Saving to: ‘sample.txt’
 
+     0K ...                                                   100% 2.37M=0.002s
+
+2026-12-25 19:01:40 (2.37 MB/s) - ‘sample.txt’ saved [3808/3808]
+
+-r--r--r-- 1 nure nure 0 Dec 25 14:48 secure.txt
+Hello, Linux!
+All Linux Basics tasks completed successfully.
